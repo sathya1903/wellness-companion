@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.9796,
+  "f1_macro": 0.9791,
+  "f1_weighted": 0.9795,
+  "best_model": "LogisticRegression",
+  "cv_results": {
+    "LogisticRegression": {
+      "accuracy": 0.9685,
+      "f1_macro": 0.9662
+    },
+    "MultinomialNB": {
+      "accuracy": 0.9685,
+      "f1_macro": 0.9662
+    },
+    "LinearSVC": {
+      "accuracy": 0.9685,
+      "f1_macro": 0.9662
+    }
+  }
+}
